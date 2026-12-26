@@ -52,7 +52,7 @@ If included, will fail if coverage drops more than the given percentage
 ## Example usage
 
 ```yml
-uses: fjlopezs/lcov-reporter-action@v1.0.0
+uses: fjlopezs/lcov-reporter-action@v1.1.0
 with:
   lcov-file: ./coverage/lcov.info
 ```
