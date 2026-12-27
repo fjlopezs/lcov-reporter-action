@@ -41,5 +41,5 @@ inputs:
     description: If included, will fail if coverage drops more than the given percentage
     required: false
 runs:
-  using: node20
+  using: node24
   main: dist/main.js
